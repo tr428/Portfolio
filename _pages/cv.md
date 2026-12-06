@@ -1,60 +1,21 @@
 ---
 layout: cv
-title: CV
+title: Resume
 permalink: /cv/
 ---
-# Curriculum Vitae
 
-[Download my CV]({{ "/assets/CV.pdf" | relative_url }}) in PDF format.
+<p>
+  <a href="{{ '/assets/CV.pdf' | relative_url }}" target="_blank" rel="noopener">
+    Open résumé in a new tab
+  </a>
+  ·
+  <a href="{{ '/assets/CV.pdf' | relative_url }}" download>
+    Download résumé
+  </a>
+</p>
 
-
----
-
-## Objective
-One or two sentences: what you are studying, and what you are looking for next.
-
----
-
-## Education
-- **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
-
----
-
-## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
-
----
-
-## Projects
-- **Project title**:  
-  *One line about what it was*  
-  - What you did  
-  - What came of it  
-
----
-
-## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
-
----
-
-## Achievements & Certifications
-- Certification, issuing organization, year  
-
----
-
-## Extracurricular Activities
-- Member of a club or project team  
-
----
-
-## References
-Available upon request.
-
+<iframe
+  src="{{ '/assets/CV.pdf' | relative_url }}#view=FitH&navpanes=0"
+  title="Tharun Ramachandran's résumé"
+  style="width: 100%; height: 1100px; border: 1px solid #ddd; border-radius: 6px;">
+</iframe>
