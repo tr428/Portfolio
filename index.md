@@ -5,6 +5,8 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I'm Tharun Ramachandran, a mechanical engineering student at Cornell University interested in mechanical design, structural dynamics, and aerospace systems.
+
+Through Cornell Seismic Design and the Space Domain Awareness Lab, I work on projects involving CAD, fabrication, structural analysis, and physical testing. I enjoy connecting engineering theory with hands-on design and learning how systems behave through prototyping and iteration.
+
+I'm seeking internship opportunities where I can contribute to the design, analysis, and testing of mechanical and aerospace systems.
